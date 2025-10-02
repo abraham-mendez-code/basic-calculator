@@ -4,6 +4,19 @@ import java.util.Scanner;
 
 public class CalculatorApp {
 
+    /*
+        Exercise 3:
+
+        Create a Java application named BasicCalculator that reads in two floating point
+        numbers and then asks the user whether they want to add, subtract, multiply or
+        divide the two numbers.
+        Remember: When creating a new Java project, create a new git repository and
+        commit your changes often! Don’t forget to push to github.com. Always create
+        the Github repository before creating a new Java project.
+        For this exercise, only code the questions. We won’t calculate add, subtract,
+        multiply or divide. For this exercise, always multiply.
+     */
+
     public static void main(String[] args) {
 
         // Create a scanner object to read input
